@@ -1,0 +1,22 @@
+
+{
+  "name": "Sonic Runners Revival",
+  "iconURL": "https://sonicrunners.com/assets/logo_smaller.png",
+  "website": "https://sonicrunners.com/#/",
+  "apps": [
+    {
+      "name": "Sonic Runners Revival",
+      "bundleIdentifier": "com.sonicrunners.revival",
+      "developerName": "Revival Team",
+      "iconURL": "https://i.ibb.co/B2cHfZHv/Sonic-Runners-Revival-Liquid-Glass.png",
+      "localizedDescription": "The Sonic Runners Revival project is dedicated to bringing back the once discontinued game by SEGA, with new features and perks. To begin, please select a category, or scroll down for more information.",
+      "versions": [
+        {
+          "version": "2.2.4",
+          "date": "2024-01-10",
+          "downloadURL": "https://assets.sonicrunners.com/srr224.ipa"
+        }
+      ]
+    }
+  ]
+}
