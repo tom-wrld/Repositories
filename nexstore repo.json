@@ -1,0 +1,26 @@
+
+{
+  "name": "NexSideloading App Source",
+  "identifier": "nexsideloading.app-source",
+  "iconURL": "https://sideloading.net/logo.png",
+  "headerURL": "https://sideloading.net/logo.png",
+  "website": "https://github.com/NexSideloading/app-source",
+  "apps": [
+    {
+      "name": "NexStore",
+      "bundleIdentifier": "com.novadev.nexstore",
+      "developerName": "NovaDev404",
+      "subtitle": "The best sideloading app for iOS!",
+      "localizedDescription": "This app allows you to install and manage applications contained in a single app, using certificate pairs and various installation techniques to allow apps to install to your device. This is an entirely stock application and uses built-in features to be able to do this!",
+      "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/NexStore.png",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "date": "2026-10-31",
+          "localizedDescription": "This app allows you to install and manage applications contained in a single app, using certificate pairs and various installation techniques to allow apps to install to your device. This is an entirely stock application and uses built-in features to be able to do this!",
+          "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/NexStore.ipa"
+        }
+      ]
+    }
+  ]
+}
