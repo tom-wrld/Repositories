@@ -1,0 +1,113 @@
+
+{
+  "name": "Five Nights at Freddy's",
+  "iconURL": "https://i.ibb.co/gZWxgfdG/Five-Nights-at-Freddy-s.png",
+  "tintColor": "000000",
+  "apps": [
+    {
+      "name": "Five Nights at Freddy's",
+      "bundleIdentifier": "com.scottgames.fivenights",
+      "developerName": "CLICKTEAM LLC USA",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/77/03/9b77034f-5ade-ddf5-9c2d-48fd8a546c62/AppIcon-1x_U007epad-0-85-220-0.png/1000x1000Icon.ApSiOS01-75.png",
+      "localizedDescription": "You have the night watch",
+      "versions": [
+        {
+          "version": "2.0.5",
+          "date": "2024-03-07",
+          "size": 115600000,
+          "downloadURL": "https://dl.iosvizor.net/five-nights-at-freddys/Five-Nights-at-Freddys-v2.0.5-iosvizor.ipa"
+        }
+      ]
+    },
+    {
+      "name": "Five Nights at Freddy's 2",
+      "bundleIdentifier": "com.scottgames.fnaf2",
+      "developerName": "CLICKTEAM LLC USA",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/74/30/b1/7430b134-0ebe-53ef-88b9-53cfc8d3acce/AppIcon-0-0-1x_U007epad-0-0-0-0-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/1000x1000Icon.ApSiOS01-75.png",
+      "localizedDescription": "No place to run",
+      "versions": [
+        {
+          "version": "2.0.5",
+          "date": "2023-10-16",
+          "size": 123500000,
+          "downloadURL": "https://dl.iosvizor.net/five-nights-at-freddys-2/Five-Nights-at-Freddys-2-v2.0.5-iosvizor.com.ipa"
+        }
+      ]
+    },
+    {
+      "name": "Five Nights at Freddy's 3",
+      "bundleIdentifier": "com.scottgames.fivenights3",
+      "developerName": "CLICKTEAM LLC USA",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/67/c1/68/67c16812-d955-5bc5-789d-a52eb8d38940/AppIcon-1x_U007epad-0-1-85-220-0.png/1000x1000Icon.ApSiOS01-75.png",
+      "localizedDescription": "It's all in your mind",
+      "versions": [
+        {
+          "version": "2.0.3",
+          "date": "2025-08-30",
+          "size": 71200000,
+          "downloadURL": "https://dl.iosvizor.net/five-nights-at-freddys-3/Five-Nights-at-Freddys-3-v2-0-3.ipa"
+        }
+      ]
+    },
+    {
+      "name": "Five Nights at Freddy's 4",
+      "bundleIdentifier": "com.scottgames.fnaf4",
+      "developerName": "CLICKTEAM LLC USA",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/ad/73/d4/ad73d428-ce0b-5b46-2883-9b424d0a3408/AppIcon-1x_U007epad-0-85-220-0.png/1000x1000Icon.ApSiOS01-75.png",
+      "localizedDescription": "What have you brought home",
+      "versions": [
+        {
+          "version": "2.0.2",
+          "date": "2023-10-21",
+          "size": 57500000,
+          "downloadURL": "https://dl.iosvizor.net/five-nights-at-freddys-4/Five-Nights-at-Freddys-4-v2-0-2.ipa"
+        }
+      ]
+    },
+    {
+      "name": "Five Nights at Freddy's: SL",
+      "bundleIdentifier": "com.scottgames.sisterlocation",
+      "developerName": "CLICKTEAM LLC USA",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b5/ae/4c/b5ae4c56-804f-1953-6fd5-eeabec3f759c/AppIcon-1x_U007epad-0-1-85-220-0.png/1000x1000Icon.ApSiOS01-75.png",
+      "localizedDescription": "There was never just one",
+      "versions": [
+        {
+          "version": "2.0.4",
+          "date": "2025-08-18",
+          "size": 313900000,
+          "downloadURL": "https://dl.iosvizor.net/five-nights-at-freddys-sl/Five-Nights-at-Freddys-SL-v2-0-41.ipa"
+        }
+      ]
+    },
+    {
+      "name": "FNaF 6: Pizzeria Simulator",
+      "bundleIdentifier": "com.clickteam.freddyfazbearspizzeriasimulator",
+      "developerName": "CLICKTEAM LLC USA",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/43/0f/03/430f0325-5356-bee3-4db9-e3b6250fd7fa/AppIcon-1x_U007epad-0-85-220-0.png/1000x1000Icon.ApSiOS01-75.png",
+      "localizedDescription": "It's your time to shine",
+      "versions": [
+        {
+          "version": "1.0.3",
+          "date": "2023-10-27",
+          "size": 167700000,
+          "downloadURL": "https://archive.org/download/freddy-fazbears-pizzeria-simulator-v-1.0.3/Freddy%20Fazbear%27s%20Pizzeria%20Simulator%20%28v1.0.3%29.ipa"
+        }
+      ]
+    },
+    {
+      "name": "Ultimate Custom Night",
+      "bundleIdentifier": "com.clickteam.ultimatecustomnight",
+      "developerName": "CLICKTEAM LLC USA",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/38/10/f63810f5-343a-8da2-3e16-fafaab7a071a/AppIcon-1x_U007epad-0-85-220-0.png/1000x1000Icon.ApSiOS01-75.png",
+      "localizedDescription": "The ultimate FNaF mashup",
+      "versions": [
+        {
+          "version": "1.0.6",
+          "date": "2025-04-09",
+          "size": 218500000,
+          "downloadURL": "https://dl.iosvizor.net/ultimate-custom-night/ultimate-custom-night-v1.0.6-iosvizor.ipa"
+        }
+      ]
+    }
+  ]
+}
