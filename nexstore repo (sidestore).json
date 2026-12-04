@@ -1,0 +1,25 @@
+
+{
+  "name": "Nexstore Repository",
+  "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/NexStore.png",
+  "tintColor": "4886ad",
+  "apps": [
+    {
+      "name": "NexStore",
+      "bundleIdentifier": "com.novadev.nexstore",
+      "developerName": "NovaDev404",
+      "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/NexStore.png",
+      "tintColor": "4886ad",
+      "localizedDescription": "The best sideloading app for iOS!",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "date": "2026-10-31",
+          "size": 14975240,
+          "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/NexStore.ipa",
+          "localizedDescription": "The best sideloading app for iOS!"
+        }
+      ]
+    }
+  ]
+}
