@@ -6,6 +6,7 @@
   "apps": [
     {
       "name": "Sonic Movie Countdown",
+      "subtitle": "Stay up to speed with upcoming Sonic movies!",
       "bundleIdentifier": "com.sonicmovie.countdown",
       "developerName": "tom-wrld",
       "iconURL": "https://raw.githubusercontent.com/tom-wrld/Sonic-Movie-Countdown/main/PreviewIcon.png",
@@ -17,6 +18,13 @@
           "downloadURL": "https://github.com/tom-wrld/Sonic-Movie-Countdown/releases/download/1.0.1/SonicMovieCountdown-v1.0.1.ipa",
           "localizedDescription": "- Added the new official Sonic the Hedgehog 4 trailer.\n- General improvements and bug fixes.",
           "size": 5494538
+        },
+        {
+          "version": "1.0",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/tom-wrld/Sonic-Movie-Countdown/releases/download/1.0/Sonic.Movie.Countdown.1.0.ipa",
+          "localizedDescription": "- Release",
+          "size": 5525586
         }
       ]
     }
