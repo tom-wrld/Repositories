@@ -1,0 +1,24 @@
+
+{
+  "name": "Sonic Movie Countdown",
+  "iconURL": "https://i.ibb.co/NdF7ZkGv/Paramount-Pictures-Sonic-The-Hedgehog-4.png",
+  "website": "https://www.sonicthehedgehogmovie.com/",
+  "apps": [
+    {
+      "name": "Sonic Movie Countdown",
+      "bundleIdentifier": "com.sonicmovie.countdown",
+      "developerName": "tom-wrld",
+      "iconURL": "https://raw.githubusercontent.com/tom-wrld/Sonic-Movie-Countdown/main/PreviewIcon.png",
+      "localizedDescription": "An iOS app for keeping track of upcoming Sonic movies, with live countdowns, trailers, posters and more.",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-09",
+          "downloadURL": "https://github.com/tom-wrld/Sonic-Movie-Countdown/releases/download/1.0.1/SonicMovieCountdown-v1.0.1.ipa",
+          "localizedDescription": "- Added the new official Sonic the Hedgehog 4 trailer.\n- General improvements and bug fixes.",
+          "size": 5494538
+        }
+      ]
+    }
+  ]
+}

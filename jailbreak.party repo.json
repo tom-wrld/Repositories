@@ -1,0 +1,83 @@
+
+{
+  "name": "jailbreak.party",
+  "website": "https://jailbreak.party/",
+  "iconURL": "https://avatars.githubusercontent.com/u/181679183?s",
+  "apps": [
+    {
+      "name": "Erosion",
+      "bundleIdentifier": "com.jbdotparty.Erosion",
+      "developerName": "lunginspector, forcequit, 0xjohnny, Skadz, rooootdev, and neonmodder123",
+      "iconURL": "https://raw.githubusercontent.com/jailbreakdotparty/Erosion/main/PreviewIcon.png",
+      "subtitle": "iOS customization toolbox using the worse_query sandbox escape.",
+      "localizedDescription": "Supports iOS 26.0 - 26.7.2, iOS 27.0 - 27.2.1, & 27.3 beta 1.",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/1.0/Erosion_v1.0.ipa"
+        }
+      ]
+    },
+    {
+      "name": "Filos",
+      "bundleIdentifier": "com.jbdotparty.filos",
+      "developerName": "lunginspector, skadz108, and rooootdev",
+      "iconURL": "https://raw.githubusercontent.com/jailbreakdotparty/Filos/main/PreviewIcon.png",
+      "subtitle": "Modern and open-source file manager for iDevices.",
+      "localizedDescription": "Supports iOS 15.0 - Latest",
+      "versions": [
+        {
+          "version": "0.1",
+          "date": "2026-10-03",
+          "downloadURL": "https://github.com/jailbreakdotparty/Filos/releases/download/0.1/Filos_0.1_release.ipa"
+        }
+      ]
+    },
+    {
+      "name": "Lithium",
+      "bundleIdentifier": "com.jbdotparty.Lithium",
+      "developerName": "lunginspector",
+      "iconURL": "https://raw.githubusercontent.com/jailbreakdotparty/Lithium/rewrite/PreviewIcon.png",
+      "subtitle": "A configuration profile generator centered around device customization.",
+      "localizedDescription": "Supports iOS 16.0 - Latest",
+      "versions": [
+        {
+          "version": "0.2",
+          "date": "2026-07-03",
+          "downloadURL": "https://github.com/jailbreakdotparty/Lithium/releases/download/0.2/Lithium_v0.2.ipa"
+        }
+      ]
+    },
+    {
+      "name": "PancakeStore (EoL)",
+      "bundleIdentifier": "com.jbdotparty.PancakeStore",
+      "developerName": "Mineek, skadz108, and lunginspector",
+      "iconURL": "https://raw.githubusercontent.com/jailbreakdotparty/PancakeStore/main/PreviewIcon.png",
+      "subtitle": "iOS app downgrader based off of MuffinStore Jailed.",
+      "localizedDescription": "Supports iOS 16.4 - Latest",
+      "versions": [
+        {
+          "version": "1.3.1",
+          "date": "2026-07-27",
+          "downloadURL": "https://github.com/jailbreakdotparty/PancakeStore/releases/download/1.3.1/PancakeStore_v1.3.1.ipa"
+        }
+      ]
+    },
+    {
+      "name": "dirtyZero",
+      "bundleIdentifier": "com.jbdotparty.dirtyZero",
+      "developerName": "skadz108, lunginspector, Ian Beer, and neonmodder123",
+      "iconURL": "https://i.ibb.co/4nGsfjBw/dirty-Zero-Liquid-Glass.png",
+      "subtitle": "Simple customization toolbox, utilizing CVE-2025-24203.",
+      "localizedDescription": "Supports iOS 16.0 - iOS 18.3.2.",
+      "versions": [
+        {
+          "version": "2.0",
+          "date": "2026-06-29",
+          "downloadURL": "https://github.com/jailbreakdotparty/dirtyZero/releases/download/2.0/dirtyZero_v2.0.ipa"
+        }
+      ]
+    }
+  ]
+}

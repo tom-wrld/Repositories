@@ -1,0 +1,35 @@
+
+{
+  "name": "EZFN",
+  "iconURL": "https://ezfn.dev/assets/img/EzfnLogo.png",
+  "apps": [
+    {
+      "name": "Fortnite",
+      "bundleIdentifier": "Fortnite - EZFN",
+      "developerName": "EZFN Team",
+      "iconURL": "https://i.ibb.co/W4NQFdyy/Fortnite-Chapter-1-Liquid-Glass.png",
+      "subtitle": "Chapter 1: Season 7",
+      "localizedDescription": "Relive the thrill of classic battle royale moments! Dive into familiar battlegrounds, rediscover timeless strategies, and dominate like you did in the early days.",
+      "versions": [
+        {
+          "version": "7.40.2",
+          "downloadURL": "https://cdn-test.ezfn.dev/IPAs/Fortnite+Release-7.40-CL-5011364-V2.ipa"
+        }
+      ]
+    },
+    {
+      "name": "Fortnite",
+      "bundleIdentifier": "dev.ezfn.FortniteS1261",
+      "developerName": "EZFN Team",
+      "iconURL": "https://i.ibb.co/nMnX0jmr/Fortnite-Chapter-2-Season-2-Liquid-Glass.png",
+      "subtitle": "Chapter 2: Season 2",
+      "localizedDescription": "Relive the thrill of classic battle royale moments! Dive into familiar battlegrounds, rediscover timeless strategies, and dominate like you did in the early days.",
+      "versions": [
+        {
+          "version": "12.61.0",
+          "downloadURL": "https://releases.ezfn.app/ogfn/latest/EZFN-OGFN-Season12.ipa"
+        }
+      ]
+    }
+  ]
+}
