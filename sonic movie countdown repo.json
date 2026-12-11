@@ -13,6 +13,13 @@
       "localizedDescription": "An iOS app for keeping track of upcoming Sonic movies, with live countdowns, trailers, posters and more.",
       "versions": [
         {
+          "version": "1.0.2",
+          "date": "2026-12-10",
+          "downloadURL": "https://github.com/tom-wrld/Sonic-Movie-Countdown/releases/download/1.0.2/SonicMovieCountdown-v1.0.2.ipa",
+          "localizedDescription": "- Improved trailer thumbnail and poster quality.\n- Improved poster rendering when zooming.\n- Fixed an issue where the Appearance icon would incorrectly display blue.\n- Minor improvements and bug fixes.",
+          "size": 5494538
+        },
+        {
           "version": "1.0.1",
           "date": "2026-12-09",
           "downloadURL": "https://github.com/tom-wrld/Sonic-Movie-Countdown/releases/download/1.0.1/SonicMovieCountdown-v1.0.1.ipa",
