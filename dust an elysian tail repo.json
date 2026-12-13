@@ -1,0 +1,22 @@
+
+{
+  "name": "Dust: An Elysian Tail",
+  "iconURL": "https://cdn2.steamgriddb.com/logo/f6127362ba4727c54d742b7ab1ae7c1c.png",
+  "apps": [
+    {
+      "name": "Dust: An Elysian Tail",
+      "bundleIdentifier": "com.humblehearts.dustanelysiantail",
+      "developerName": "Humble Hearts LLC",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/2e/dc/a2/2edca274-ac98-4a65-2ab8-6ad9804720a3/mzl.odqjzyqc.png/1000x1000Icon.ApSiOS01-75.png",
+      "subtitle": "Roleplaying",
+      "localizedDescription": "Immerse yourself in a gorgeous hand-painted world on a search for your true identity. As the mysterious warrior, Dust, your action-packed journey will take you from peaceful glades to snowy mountaintops and beyond. At your disposal is the mythical Blade of Ahrah, capable of turning its wielder into an unstoppable force of nature, and the blade's diminutive guardian, Fidget.",
+      "versions": [
+        {
+          "version": "1.7",
+          "date": "2017-11-16",
+          "downloadURL": "https://dl.iosvizor.net/dust-an-elysian-tail/Dust-v1.7-iosvizor.com.ipa"
+        }
+      ]
+    }
+  ]
+}

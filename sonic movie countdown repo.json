@@ -1,0 +1,45 @@
+{
+  "name": "Sonic Movie Countdown",
+  "iconURL": "https://i.ibb.co/NdF7ZkGv/Paramount-Pictures-Sonic-The-Hedgehog-4.png",
+  "website": "https://www.sonicthehedgehogmovie.com/",
+  "apps": [
+    {
+      "name": "Sonic Movie Countdown",
+      "subtitle": "Stay up to speed with upcoming Sonic movies!",
+      "bundleIdentifier": "com.sonicmovie.countdown",
+      "developerName": "tom-wrld",
+      "iconURL": "https://raw.githubusercontent.com/tom-wrld/Sonic-Movie-Countdown/main/PreviewIcon.png",
+      "localizedDescription": "An iOS app for keeping track of upcoming Sonic movies, with live countdowns, trailers, posters and more.",
+      "versions": [
+        {
+          "version": "1.0.3",
+          "date": "2026-12-12",
+          "downloadURL": "https://github.com/tom-wrld/Sonic-Movie-Countdown/releases/download/1.0.3/SonicMovieCountdown-1.0.3.ipa",
+          "localizedDescription": "- Updated app typography.\n- Added support for in-app trailer playback.\n- Added fullscreen navigation for trailers and posters.\n- Added swipe-down gestures to dismiss fullscreen trailers and posters.\n- Added swipe gestures to navigate between trailers and posters.\n- Added notifications for newly released trailers and posters.\n- Added in-app notifications for available app updates.\n- Improved landscape support for fullscreen trailers and posters.\n- Improved loading speeds and animations.\n- Fixed an issue where poster previews would appear blank when sharing.\n- Minor improvements and bug fixes.",
+          "size": 5390000
+        },
+        {
+          "version": "1.0.2",
+          "date": "2026-12-10",
+          "downloadURL": "https://github.com/tom-wrld/Sonic-Movie-Countdown/releases/download/1.0.2/SonicMovieCountdown-v1.0.2.ipa",
+          "localizedDescription": "- Improved trailer thumbnail and poster quality.\n- Improved poster rendering when zooming.\n- Fixed an issue where the Appearance icon would incorrectly display blue.\n- Minor improvements and bug fixes.",
+          "size": 5240000
+        },
+        {
+          "version": "1.0.1",
+          "date": "2026-12-09",
+          "downloadURL": "https://github.com/tom-wrld/Sonic-Movie-Countdown/releases/download/1.0.1/SonicMovieCountdown-v1.0.1.ipa",
+          "localizedDescription": "- Added the new official Sonic the Hedgehog 4 trailer.\n- General improvements and bug fixes.",
+          "size": 5240000
+        },
+        {
+          "version": "1.0",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/tom-wrld/Sonic-Movie-Countdown/releases/download/1.0/Sonic.Movie.Countdown.1.0.ipa",
+          "localizedDescription": "- Release",
+          "size": 5270000
+        }
+      ]
+    }
+  ]
+}

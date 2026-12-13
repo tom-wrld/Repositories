@@ -1,0 +1,97 @@
+
+{
+  "name": "Sonic The Hedgehog",
+  "iconURL": "https://i.ibb.co/7dDZY3Wj/Sonic-the-Hedgehog.png",
+  "apps": [
+    {
+      "name": "Sonic Dream Team",
+      "bundleIdentifier": "com.sega.sdt",
+      "developerName": "SEGA",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/31/64/00/316400d7-e93f-2a93-3e8d-a62bdfcc9a4d/Placeholder.mill/1000x1000Icon.ApSiOS01-75.png",
+      "subtitle": "3D Prime Adventure",
+      "localizedDescription": "Sonic the Hedgehog is back to explore brand new levels in Sonic Dream Team! Explore the new Sweet Dreams Zone and uncover the Dream Moons. Discover new toys and fresh gameplay mechanics in a game packed with non-stop action and thrilling adventures!",
+      "versions": [
+        {
+          "version": "1.10.0",
+          "date": "2025-09-17",
+          "downloadURL": "https://archive.org/download/sonic-the-hedgehog-ipa-collection/Sonic%20Dream%20Team%20%28v1.10.0%29.ipa"
+        }
+      ]
+    },
+    {
+      "name": "Sonic Racing",
+      "bundleIdentifier": "com.sega.kartios",
+      "developerName": "SEGA",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cb/fd/22/cbfd228a-79a0-ecb4-6fc2-49489b2bf9f5/Placeholder.mill/1000x1000Icon.ApSiOS01-75.png",
+      "subtitle": "Super Speed Racing",
+      "localizedDescription": "The world's fastest hedgehog is back in SONIC RACING! Take control of one of 15 playable characters from the Sonic universe and compete in the ultimate multiplayer racing experience. COLLECT power-ups, SET traps and ATTACK competitors all while driving at high speed. Ready, Set, RACE!",
+      "versions": [
+        {
+          "version": "2.10.0",
+          "date": "2025-09-09",
+          "downloadURL": "https://archive.org/download/sonic-the-hedgehog-ipa-collection/Sonic%20Racing%20%28v2.10.0%29.ipa"
+        }
+      ]
+    },
+    {
+      "name": "Sonic Dash+",
+      "bundleIdentifier": "com.sega.sonicdashplus",
+      "developerName": "SEGA",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/95/ec/58/95ec58cf-fa8b-f997-9083-406f0dc543f7/Placeholder.mill/1000x1000Icon.ApSiOS01-75.png",
+      "subtitle": "Original Endless Running Game",
+      "localizedDescription": "Run, jump, and dash through stunning 3D environments as Sonic the Hedgehog and other Sonic characters in this fun racing & endless runner game. Run and race past challenging obstacles in this fast and frenzied endless running game by SEGA!",
+      "versions": [
+        {
+          "version": "2.25.0",
+          "date": "2025-09-09",
+          "downloadURL": "https://archive.org/download/sonic-the-hedgehog-ipa-collection/Sonic%20Dash%2B%20%28v2.25.0%29.ipa"
+        }
+      ]
+    },
+    {
+      "name": "Sonic Jump™",
+      "bundleIdentifier": "com.sega.sjump",
+      "developerName": "SEGA",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/4a/c1/4a4ac15e-24cc-8d60-3b24-694173f745b7/Placeholder.mill/1000x1000Icon.ApSiOS01-75.png",
+      "subtitle": "Casual",
+      "localizedDescription": "Jump, spin and smash your way into the sky as you battle Dr. Eggman with Sonic and his friends!",
+      "versions": [
+        {
+          "version": "2.4.1",
+          "date": "2024-10-17",
+          "downloadURL": "https://archive.org/download/sonic-the-hedgehog-ipa-collection/Sonic%20Jump%20%28v2.4.1%29.ipa"
+        }
+      ]
+    },
+    {
+      "name": "Sonic Jump Fever",
+      "bundleIdentifier": "com.sega.sjumpblitz",
+      "developerName": "SEGA",
+      "iconURL": "https://i.ibb.co/9HWPpHCt/Sonic-Jump-Fever-Liquid-Glass.png",
+      "subtitle": "Catch the Fever!",
+      "localizedDescription": "Prepare to feel the FEVER in an explosive race against the clock! Join Sonic and friends in high-speed bursts of vertical jumping mayhem. Play for free and rack up huge combos to blast past your friends’ high scores.",
+      "versions": [
+        {
+          "version": "1.6.1",
+          "date": "2017-01-25",
+          "downloadURL": "https://archive.org/download/sonic-the-hedgehog-ipa-collection/Sonic%20Jump%20Fever%20%28v1.6.1%29.ipa"
+        }
+      ]
+    },
+    {
+      "name": "Sonic Runners Adventure",
+      "bundleIdentifier": "com.gameloft.sonicrunner",
+      "developerName": "Gameloft",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/08/cc/aa/08ccaab4-40ca-7c03-61f8-58b42c1c00ac/AppIcon-0-0-1x_U007emarketing-0-11-0-0-85-220.png/1000x1000Icon.ApSiOS01-75.png",
+      "subtitle": "The Action Platformer Legend",
+      "localizedDescription": "Run with Sonic, the speed legend, and all his friends in his first mobile platformer of 2018!",
+      "versions": [
+        {
+          "version": "1.0.14",
+          "date": "2025-07-28",
+          "downloadURL": "https://archive.org/download/sonic-the-hedgehog-ipa-collection/Sonic%20Runners%20Adventure%20%28v1.0.14%29.ipa"
+        }
+      ]
+    }
+  ]
+}
