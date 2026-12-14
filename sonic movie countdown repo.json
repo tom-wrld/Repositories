@@ -1,3 +1,4 @@
+
 {
   "name": "Sonic Movie Countdown",
   "iconURL": "https://i.ibb.co/NdF7ZkGv/Paramount-Pictures-Sonic-The-Hedgehog-4.png",
@@ -11,6 +12,13 @@
       "iconURL": "https://raw.githubusercontent.com/tom-wrld/Sonic-Movie-Countdown/main/PreviewIcon.png",
       "localizedDescription": "An iOS app for keeping track of upcoming Sonic movies, with live countdowns, trailers, posters and more.",
       "versions": [
+        {
+          "version": "1.0.4",
+          "date": "2026-12-14",
+          "downloadURL": "https://github.com/tom-wrld/Sonic-Movie-Countdown/releases/download/1.0.4/SonicMovieCountdown-1.0.4.ipa",
+          "localizedDescription": "- Added individual reset options for Appearance settings.\n- Added pull-to-refresh support.\n- Improved compatibility with older iOS versions.\n- Minor improvements and bug fixes.",
+          "size": 5440000
+        },
         {
           "version": "1.0.3",
           "date": "2026-12-12",
