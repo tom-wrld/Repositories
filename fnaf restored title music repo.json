@@ -1,0 +1,67 @@
+
+{
+  "name": "Five Nights at Freddy's: Restored Title Music",
+  "iconURL": "https://i.ibb.co/rKbKFbk9/Five-Nights-at-Freddy-s-Gray.png",
+  "apps": [
+    {
+      "name": "Five Nights at Freddy's",
+      "bundleIdentifier": "com.scottgames.fivenights",
+      "developerName": "CLICKTEAM LLC USA",
+      "iconURL": "https://i.ibb.co/4nc7Ysqk/Five-Nights-at-Freddy-s-Gray.png",
+      "subtitle": "You have the night watch",
+      "localizedDescription": "Welcome to your new summer job at Freddy Fazbear's Pizza, where kids and parents alike come for entertainment and food as far as the eye can see! The main attraction is Freddy Fazbear, of course; and his two friends. They are animatronic robots, programmed to please the crowds! The robots' behavior has become somewhat unpredictable at night however, and it was much cheaper to hire you as a security guard than to find a repairman.",
+      "versions": [
+        {
+          "version": "2.0.5",
+          "date": "2024-03-07",
+          "downloadURL": "https://archive.org/download/five-nights-at-freddys-restored-title-music-i-os/Five%20Nights%20at%20Freddy%27s.ipa"
+        }
+      ]
+    },
+    {
+      "name": "Five Nights at Freddy's 2",
+      "bundleIdentifier": "com.scottgames.fnaf2",
+      "developerName": "CLICKTEAM LLC USA",
+      "iconURL": "https://i.ibb.co/fzxczMxD/Five-Nights-at-Freddy-s-2-Gray.png",
+      "subtitle": "No place to run",
+      "localizedDescription": "Welcome back to the new and improved Freddy Fazbear's Pizza! In Five Nights at Freddy's 2, the old and aging animatronics are joined by a new cast of characters. They are kid-friendly, updated with the latest in facial recognition technology, tied into local criminal databases, and promise to put on a safe and entertaining show for kids and grown-ups alike!",
+      "versions": [
+        {
+          "version": "2.0.5",
+          "date": "2023-10-16",
+          "downloadURL": "https://archive.org/download/five-nights-at-freddys-restored-title-music-i-os/Five%20Nights%20at%20Freddy%27s%202.ipa"
+        }
+      ]
+    },
+    {
+      "name": "Five Nights at Freddy's 3",
+      "bundleIdentifier": "com.scottgames.fivenights3",
+      "developerName": "CLICKTEAM LLC USA",
+      "iconURL": "https://i.ibb.co/vCskdvt9/Five-Nights-at-Freddy-s-3-Gray.png",
+      "subtitle": "It's all in your mind",
+      "localizedDescription": "Thirty years after Freddy Fazbear's Pizza closed its doors, the events that took place there have become nothing more than a rumor and a childhood memory, but the owners of Fazbear's Fright: The Horror Attraction are determined to revive the legend and make the experience as authentic as possible for patrons, going to great lengths to find anything that might have survived decades of neglect and ruin.",
+      "versions": [
+        {
+          "version": "2.0.3",
+          "date": "2025-08-30",
+          "downloadURL": "https://archive.org/download/five-nights-at-freddys-restored-title-music-i-os/Five%20Nights%20at%20Freddy%27s%203.ipa"
+        }
+      ]
+    },
+    {
+      "name": "Five Nights at Freddy's 4",
+      "bundleIdentifier": "com.scottgames.fnaf4",
+      "developerName": "CLICKTEAM LLC USA",
+      "iconURL": "https://i.ibb.co/S4JtZKkm/Five-Nights-at-Freddy-s-4-Gray.png",
+      "subtitle": "What have you brought home",
+      "localizedDescription": "In this last chapter of the Five Nights at Freddy's original story, you must once again defend yourself against Freddy Fazbear, Chica, Bonnie, Foxy, and even worse things that lurk in the shadows. Playing as a child whose role is yet unknown, you must safeguard yourself until 6am by watching the doors, as well as warding off unwanted creatures that may venture into your closet or onto the bed behind you.",
+      "versions": [
+        {
+          "version": "2.0.2",
+          "date": "2023-10-21",
+          "downloadURL": "https://archive.org/download/five-nights-at-freddys-restored-title-music-i-os/Five%20Nights%20at%20Freddy%27s%204.ipa"
+        }
+      ]
+    }
+  ]
+}
